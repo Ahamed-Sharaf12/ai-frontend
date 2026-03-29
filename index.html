@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Website Builder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white flex flex-col items-center p-6">
+
+  <h1 class="text-4xl font-bold mb-6">⚡ AI Website Builder</h1>
+
+  <textarea id="prompt"
+    class="w-full max-w-2xl p-4 rounded-lg text-black"
+    placeholder="Describe your website (e.g. portfolio, gym site, business page)">
+  </textarea>
+
+  <button onclick="generateSite()"
+    class="mt-4 px-6 py-3 bg-blue-600 rounded-lg hover:bg-blue-700">
+    Generate Website
+  </button>
+
+  <iframe id="preview"
+    class="w-full max-w-4xl h-[500px] mt-6 border border-gray-700 rounded-lg">
+  </iframe>
+
+  <button onclick="downloadSite()"
+    class="mt-4 px-6 py-3 bg-green-600 rounded-lg hover:bg-green-700">
+    Download Website
+  </button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
